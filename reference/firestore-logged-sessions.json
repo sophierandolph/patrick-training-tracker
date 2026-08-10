@@ -1,0 +1,732 @@
+{
+  "2026-05-28_Upper_Body___Return_Week__Day_1": {
+    "readiness": null,
+    "exercises": [
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Warm-Up A: Cardio (10 min)",
+        "name": "Treadmill \u2014 Interval Walk/Jog"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          },
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Warm-Up B: Achilles Tendon Primer",
+        "name": "Isometric Calf Hold (single leg)"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 15
+          }
+        ],
+        "circuit": "Upper Body Warm-Up (8 min)",
+        "name": "Loop Band Pull-Aparts"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 10
+          }
+        ],
+        "circuit": "Upper Body Warm-Up (8 min)",
+        "name": "Bodyweight Y-T-W"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 20
+          }
+        ],
+        "circuit": "Upper Body Warm-Up (8 min)",
+        "name": "Arm Circles"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 10
+          }
+        ],
+        "circuit": "Upper Body Warm-Up (8 min)",
+        "name": "Wall Angels"
+      },
+      {
+        "sets": [
+          {
+            "weight": 55,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 70,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 85,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "A. Horizontal Pull + Core (3 rounds, 90 sec rest)",
+        "name": "Seated Cable Row"
+      },
+      {
+        "sets": [
+          {
+            "weight": 30,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 30,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 30,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "A. Horizontal Pull + Core (3 rounds, 90 sec rest)",
+        "name": "Single Arm DB Row"
+      },
+      {
+        "sets": [
+          {
+            "weight": 15,
+            "feel": null,
+            "reps": 1
+          },
+          {
+            "weight": 15,
+            "feel": null,
+            "reps": 1
+          },
+          {
+            "weight": 15,
+            "feel": null,
+            "reps": 1
+          }
+        ],
+        "circuit": "A. Horizontal Pull + Core (3 rounds, 90 sec rest)",
+        "name": "Tall-Kneeling Pallof Press"
+      },
+      {
+        "sets": [
+          {
+            "weight": 85,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 85,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 85,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "B. Vertical Pull + Shoulder (3 rounds, 90 sec rest)",
+        "name": "Lat Pulldown"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 15
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 15
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 15
+          }
+        ],
+        "circuit": "B. Vertical Pull + Shoulder (3 rounds, 90 sec rest)",
+        "name": "Band Pull-Aparts"
+      },
+      {
+        "sets": [
+          {
+            "weight": 50,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": 50,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": 50,
+            "feel": null,
+            "reps": 12
+          }
+        ],
+        "circuit": "B. Vertical Pull + Shoulder (3 rounds, 90 sec rest)",
+        "name": "Rear Delt Fly"
+      },
+      {
+        "sets": [
+          {
+            "weight": 25,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 25,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 25,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "C. Push + Core (3 rounds, 90 sec rest)",
+        "name": "DB Chest Press (Low Incline or Flat)"
+      },
+      {
+        "sets": [
+          {
+            "weight": 10,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": 10,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": 10,
+            "feel": null,
+            "reps": 12
+          }
+        ],
+        "circuit": "C. Push + Core (3 rounds, 90 sec rest)",
+        "name": "Lateral Raise"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "C. Push + Core (3 rounds, 90 sec rest)",
+        "name": "Scapular Push-Ups"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 12
+          }
+        ],
+        "circuit": "D. Calf Primer (3 rounds, 60 sec rest)",
+        "name": "HSR Calf Raise (Double Leg)"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Upper Body Cool-Down (5 min)",
+        "name": "Cross-Body Shoulder Stretch"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Upper Body Cool-Down (5 min)",
+        "name": "Chest Opener"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Upper Body Cool-Down (5 min)",
+        "name": "Thread the Needle"
+      }
+    ],
+    "type": "Strength",
+    "intensityCapped": false,
+    "notes": "",
+    "duration": 55,
+    "workout": "Upper Body \u2014 Return Week, Day 1",
+    "adaptationReason": null,
+    "adjustments": [],
+    "wasAdapted": false,
+    "overrideScores": null,
+    "docId": "2026-05-28_Upper_Body___Return_Week__Day_1",
+    "discomfort": null,
+    "timestamp": "2026-06-03T00:07:38.461342Z",
+    "overallFeel": null,
+    "date": "2026-05-28",
+    "wasOverridden": false,
+    "overallEffortType": null
+  },
+  "2026-05-30_Lower_Body___Return_Week__Day_2": {
+    "readiness": null,
+    "exercises": [
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Warm-Up A: Cardio (10 min)",
+        "name": "Treadmill or Stationary Bike"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          },
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Warm-Up B: Hip Prehab + Achilles Primer",
+        "name": "Isometric Calf Hold (single leg)"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 12
+          },
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 12
+          }
+        ],
+        "circuit": "Warm-Up B: Hip Prehab + Achilles Primer",
+        "name": "Standing Hip Hydrants (band)"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 8
+          }
+        ],
+        "circuit": "Warm-Up B: Hip Prehab + Achilles Primer",
+        "name": "Kickstand RDL (bodyweight)"
+      },
+      {
+        "sets": [
+          {
+            "weight": 30,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 30,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 30,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "A. Squat Pattern + Core (3 rounds, 90 sec rest)",
+        "name": "DB Goblet Squat"
+      },
+      {
+        "sets": [
+          {
+            "weight": 20,
+            "feel": null,
+            "reps": 8
+          },
+          {
+            "weight": 20,
+            "feel": null,
+            "reps": 8
+          },
+          {
+            "weight": 20,
+            "feel": null,
+            "reps": 8
+          }
+        ],
+        "circuit": "A. Squat Pattern + Core (3 rounds, 90 sec rest)",
+        "name": "Box Step-Up"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 1
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 1
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 1
+          }
+        ],
+        "circuit": "A. Squat Pattern + Core (3 rounds, 90 sec rest)",
+        "name": "Side Plank Hold"
+      },
+      {
+        "sets": [
+          {
+            "weight": 25,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 25,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "weight": 25,
+            "feel": null,
+            "reps": 10
+          }
+        ],
+        "circuit": "B. Hinge + Lunge (3 rounds, 90 sec rest)",
+        "name": "DB Romanian Deadlift"
+      },
+      {
+        "sets": [
+          {
+            "weight": 20,
+            "feel": null,
+            "reps": 8
+          },
+          {
+            "weight": 20,
+            "feel": null,
+            "reps": 8
+          },
+          {
+            "weight": 20,
+            "feel": null,
+            "reps": 8
+          }
+        ],
+        "circuit": "B. Hinge + Lunge (3 rounds, 90 sec rest)",
+        "name": "DB Reverse Lunge"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 10
+          },
+          {
+            "skipped": true
+          }
+        ],
+        "circuit": "B. Hinge + Lunge (3 rounds, 90 sec rest)",
+        "name": "Tibialis Raise (wall)"
+      },
+      {
+        "sets": [
+          {
+            "weight": 180,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": 130,
+            "feel": null,
+            "reps": 12
+          }
+        ],
+        "circuit": "C. Machine Work (2 rounds)",
+        "name": "Leg Press"
+      },
+      {
+        "sets": [
+          {
+            "weight": 60,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": 50,
+            "feel": null,
+            "reps": 12
+          }
+        ],
+        "circuit": "C. Machine Work (2 rounds)",
+        "name": "Seated Leg Curl"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 12
+          },
+          {
+            "weight": null,
+            "feel": null,
+            "reps": 12
+          }
+        ],
+        "circuit": "D. HSR Calf Raise (3 rounds, 60 sec rest)",
+        "name": "HSR Calf Raise (Double Leg)"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Cool-Down",
+        "name": "Figure-4 Hip Stretch"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Cool-Down",
+        "name": "Kneeling Hip Flexor Stretch"
+      },
+      {
+        "sets": [
+          {
+            "weight": null,
+            "feel": 3,
+            "reps": 1
+          }
+        ],
+        "circuit": "Cool-Down",
+        "name": "Seated Hamstring Stretch"
+      }
+    ],
+    "type": "Strength",
+    "intensityCapped": false,
+    "duration": 60,
+    "notes": "",
+    "workout": "Lower Body \u2014 Return Week, Day 2",
+    "adaptationReason": null,
+    "overrideScores": null,
+    "wasAdapted": false,
+    "timestamp": "2026-06-03T00:07:38.461342Z",
+    "docId": "2026-05-30_Lower_Body___Return_Week__Day_2",
+    "discomfort": null,
+    "adjustments": [],
+    "overallFeel": null,
+    "date": "2026-05-30",
+    "wasOverridden": false,
+    "overallEffortType": null
+  },
+  "2026-06-05_Upper_Body": {
+    "location": "Planet Fitness \u2014 Bozeman",
+    "exercises": [
+      {
+        "sets": [
+          {
+            "weight": 85,
+            "feel": 3,
+            "reps": 10
+          },
+          {
+            "weight": 90,
+            "feel": 3,
+            "reps": 10
+          },
+          {
+            "weight": 90,
+            "feel": 3,
+            "reps": 10
+          }
+        ],
+        "name": "Seated Cable Row"
+      },
+      {
+        "sets": [
+          {
+            "weight": 20,
+            "feel": 3,
+            "reps": 10
+          },
+          {
+            "weight": 30,
+            "feel": 3,
+            "reps": 10
+          },
+          {
+            "weight": 30,
+            "feel": 3,
+            "reps": 10
+          }
+        ],
+        "name": "Single-Arm DB Row"
+      },
+      {
+        "sets": [
+          {
+            "weight": 20,
+            "feel": 3,
+            "reps": 10
+          },
+          {
+            "weight": 20,
+            "feel": 3,
+            "reps": 10
+          },
+          {
+            "weight": 20,
+            "feel": 3,
+            "reps": 10
+          }
+        ],
+        "name": "Bicep Curl (DB)"
+      },
+      {
+        "sets": [
+          {
+            "weight": 85,
+            "feel": 3,
+            "reps": 12
+          },
+          {
+            "weight": 85,
+            "feel": 3,
+            "reps": 12
+          },
+          {
+            "weight": 85,
+            "feel": 3,
+            "reps": 12
+          }
+        ],
+        "name": "Lat Pulldown"
+      },
+      {
+        "sets": [
+          {
+            "weight": 30,
+            "feel": 3,
+            "reps": 12
+          },
+          {
+            "weight": 30,
+            "feel": 3,
+            "reps": 12
+          },
+          {
+            "weight": 30,
+            "feel": 3,
+            "reps": 12
+          }
+        ],
+        "name": "Tricep Pushdown (cable)"
+      }
+    ],
+    "name": "Upper Body",
+    "type": "Upper Body",
+    "intensity": 3,
+    "duration": 60,
+    "notes": "Data logged from Sophie's set notes. Same session as Sophie's Jun 5 upper body.",
+    "date": "2026-06-05",
+    "workout": "Upper Body",
+    "overallFeel": 3,
+    "loggedAt": "2026-06-10T13:40:39.414574",
+    "source": "cli-from-sophie-notes"
+  }
+}

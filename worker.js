@@ -1,0 +1,99 @@
+// Cloudflare Worker - Anthropic API Proxy
+// Deploy: npx wrangler deploy worker.js --name patrick-training-coach
+// Set secret: npx wrangler secret put ANTHROPIC_API_KEY
+
+// REPLACE with the GitHub Pages origin this app is actually hosted at.
+// It starts as sophierandolph.github.io since that's who created the repo --
+// update this (and redeploy the worker) if/when the repo moves to your own
+// GitHub account.
+const ALLOWED_ORIGINS = [
+  'https://sophierandolph.github.io',
+  'http://localhost',
+];
+
+function isAllowedOrigin(request) {
+  const origin = request.headers.get('Origin') || '';
+  const referer = request.headers.get('Referer') || '';
+  // Require a valid origin or referer -- no anonymous requests allowed
+  if (!origin && !referer) return false;
+  return ALLOWED_ORIGINS.some(allowed => origin.startsWith(allowed) || referer.startsWith(allowed));
+}
+
+function corsHeaders(request) {
+  const origin = request.headers.get('Origin') || '*';
+  return {
+    'Access-Control-Allow-Origin': origin,
+    'Access-Control-Allow-Methods': 'POST, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type',
+  };
+}
+
+export default {
+  async fetch(request, env) {
+    // Handle CORS preflight
+    if (request.method === 'OPTIONS') {
+      return new Response(null, {
+        headers: {
+          ...corsHeaders(request),
+          'Access-Control-Max-Age': '86400',
+        },
+      });
+    }
+
+    if (request.method !== 'POST') {
+      return new Response('Method not allowed', { status: 405 });
+    }
+
+    // Origin check
+    if (!isAllowedOrigin(request)) {
+      return new Response('Forbidden', { status: 403 });
+    }
+
+    try {
+      const { system, messages } = await request.json();
+
+      // Basic validation: messages must be an array, system must be a string
+      if (!Array.isArray(messages) || typeof system !== 'string') {
+        return new Response(JSON.stringify({ error: 'Invalid request format' }), {
+          status: 400,
+          headers: { 'Content-Type': 'application/json', ...corsHeaders(request) },
+        });
+      }
+
+      // Cap message count to prevent abuse
+      const cappedMessages = messages.slice(-20);
+
+      const response = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-api-key': env.ANTHROPIC_API_KEY,
+          'anthropic-version': '2023-06-01',
+        },
+        body: JSON.stringify({
+          model: env.MODEL_VERSION || 'claude-sonnet-4-6',
+          max_tokens: 1024,
+          system,
+          messages: cappedMessages,
+        }),
+      });
+
+      const data = await response.text();
+      return new Response(data, {
+        status: response.status,
+        headers: {
+          'Content-Type': 'application/json',
+          ...corsHeaders(request),
+        },
+      });
+    } catch (err) {
+      return new Response(JSON.stringify({ error: 'Internal server error' }), {
+        status: 500,
+        headers: {
+          'Content-Type': 'application/json',
+          ...corsHeaders(request),
+        },
+      });
+    }
+  },
+};
